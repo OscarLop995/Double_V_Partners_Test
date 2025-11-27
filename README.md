@@ -1,6 +1,6 @@
 # DOUBLE_V_PARTNERS_TEST
 
-Repositorio integral de pruebas automatizadas para **YourStore**, desarrollado por **Double V**.  
+Repositorio integral de pruebas automatizadas para **YourStore**. 
 Incluye suites de **API Testing**, **UI E2E Testing**, y **Load/Stress Testing**, todas organizadas en un solo proyecto.
 
 ## Estructura del proyecto
