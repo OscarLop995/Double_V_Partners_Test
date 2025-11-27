@@ -4,11 +4,11 @@ Repositorio integral de pruebas automatizadas para **YourStore**, desarrollado p
 Incluye suites de **API Testing**, **UI E2E Testing**, y **Load/Stress Testing**, todas organizadas en un solo proyecto.
 
 ## Estructura del proyecto
-qa-yourstore/
+DOUBLE_V_PARTNERS_TEST/
 │
-├── api/ → Pruebas de API con Supertest y Jest
+├── api/ → Pruebas de API con Playwright y TypeScript
 ├── ui/ → Pruebas E2E con Playwright
-├── performance/ → Pruebas de carga con Artillery
+├── performance/ → Pruebas de carga con K6
 
 ##  Ejecución rápida
 1. Clonar el repositorio:
